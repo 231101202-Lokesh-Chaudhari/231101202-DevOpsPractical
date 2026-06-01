@@ -1,0 +1,10 @@
+1. What is a Version Control System (VCS)?
+  A Version Control System is software that tracks and manages changes to a set of files (usually source code) over time.
+  Without a VCS, you’d probably end up saving files like script_v1.py, script_v2_final.py, and script_v3_REAL_final.py. 
+  A VCS eliminates this chaos by keeping a detailed history of every single change made to the project, allowing you to recall specific versions later.
+
+2. Why Do We Use It? (The Core Benefits)
+  History Tracking: You can see exactly who changed what line of code, when, and why (via commit messages).  
+  Reversibility: If you introduce a bug that crashes the entire application, you can instantly roll back to the last working version.  
+  Branching and Merging: You can create an isolated copy of the code (a branch) to work on a new feature safely. Once it works perfectly, you can merge it back into the main project.  
+  Collaboration: Multiple developers can work on the exact same codebase simultaneously without overwriting each other's work.
